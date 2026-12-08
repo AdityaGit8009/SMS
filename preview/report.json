@@ -1,0 +1,80 @@
+{
+    "cases": [
+        {
+            "name": "Learner 01",
+            "summary": "B.Tech CSE · Academic session 2026-27",
+            "metrics": [
+                [
+                    "Total due",
+                    "₹75,000.00"
+                ],
+                [
+                    "Recorded payments",
+                    "₹45,000.00"
+                ],
+                [
+                    "Outstanding",
+                    "₹30,000.00"
+                ]
+            ],
+            "columns": [
+                "Fee",
+                "Assessed",
+                "Paid",
+                "Remaining"
+            ],
+            "rows": [
+                [
+                    "Tuition Fee",
+                    "₹70,000.00",
+                    "₹40,000.00",
+                    "₹30,000.00"
+                ],
+                [
+                    "Examination Fee",
+                    "₹5,000.00",
+                    "₹5,000.00",
+                    "₹0.00"
+                ]
+            ]
+        },
+        {
+            "name": "Learner 02",
+            "summary": "B.Tech CSE · Academic session 2026-27",
+            "metrics": [
+                [
+                    "Total due",
+                    "₹75,000.00"
+                ],
+                [
+                    "Recorded payments",
+                    "₹75,000.00"
+                ],
+                [
+                    "Outstanding",
+                    "₹0.00"
+                ]
+            ],
+            "columns": [
+                "Fee",
+                "Assessed",
+                "Paid",
+                "Remaining"
+            ],
+            "rows": [
+                [
+                    "Tuition Fee",
+                    "₹70,000.00",
+                    "₹70,000.00",
+                    "₹0.00"
+                ],
+                [
+                    "Examination Fee",
+                    "₹5,000.00",
+                    "₹5,000.00",
+                    "₹0.00"
+                ]
+            ]
+        }
+    ]
+}

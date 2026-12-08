@@ -240,3 +240,9 @@ Check the repository for a project-specific `LICENSE` file before using or redis
 ⭐ If this project is useful, consider starring the [repository](https://github.com/AdityaGit8009/SMS).
 
 </div>
+
+## Public preview
+
+[Open the read-only preview](https://adityagit-sms-fee-ledger.vercel.app) to explore student fee ledger using synthetic records. The preview serves a static report snapshot, with browsing and filtering handled in the browser.
+
+After installing the application dependencies, run `php tools/generate-preview.php` from the repository root to regenerate the report from an isolated SQLite in-memory database. Serve `preview/` with a static server to open the preview locally.
