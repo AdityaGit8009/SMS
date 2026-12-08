@@ -163,6 +163,10 @@ This is intended for local testing. Configure an actual mail transport before de
 
 ## 🧪 Testing & Maintenance
 
+Complete the local `.env` and application-key setup before running Pest. The suite uses a fresh SQLite database in memory. Run `php --ri pdo_sqlite` to confirm SQLite support in the PHP executable on your PATH.
+
+If the optional test-output formatter raises a plugin error after the assertions finish, rerun the same command with `PAO_DISABLE=1` in your shell. In PowerShell, set `$env:PAO_DISABLE = '1'` before running the command.
+
 ```bash
 # Run the suite against in-memory SQLite
 php artisan test --compact
